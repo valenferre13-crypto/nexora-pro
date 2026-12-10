@@ -15,4 +15,7 @@ La aplicación requiere una licencia para cada computadora. Para obtenerla, envi
 
 Descarga de video, audio y fotos de plataformas compatibles; cola con descargas simultáneas configurables; conversión de video, audio e imágenes; procesamiento por lotes y biblioteca multimedia. Las plataformas y formatos disponibles dependen de los servicios y herramientas compatibles.
 
+Mejora de imágenes con IA ejecutada en la computadora: tres modelos para fotografías y uno para ilustraciones, ampliación 2× o 4× y comparación de la imagen original con el resultado. Esta función requiere una GPU compatible con Vulkan y controladores actualizados. El resultado depende de la imagen y puede incluir detalles estimados; la imagen original se conserva.
+
 Las versiones instaladas consultan este repositorio para encontrar futuras actualizaciones oficiales. Usá únicamente contenido propio o autorizado. Los avisos de licencias de componentes de terceros se incluyen con la aplicación.
+
