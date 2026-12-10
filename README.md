@@ -9,7 +9,7 @@ Encontrá el instalador y la versión portable en [las versiones publicadas](htt
 - **Instalador:** descargá y ejecutá el archivo `NEXORA-Pro-Setup-...exe`.
 - **Portable:** descomprimí el archivo `NEXORA-Pro-Portable-...zip` y ejecutá `NEXORA Pro.exe` dentro de la carpeta.
 
-La aplicación requiere una licencia para cada computadora. El instalador no tiene firma digital y Windows podría mostrar una advertencia al abrirlo.
+La aplicación requiere una licencia para cada computadora. Para obtenerla, enviá el código que aparece en la ventana de activación a **nexoraprosuite@gmail.com**. Cuando recibas la licencia, pegala en esa ventana y pulsá **Activar**. El instalador no tiene firma digital y Windows podría mostrar una advertencia al abrirlo.
 
 ## Funciones
 
